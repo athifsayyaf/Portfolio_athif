@@ -77,7 +77,7 @@
                 <h2 class="section-heading">Who am I?</h2>
                 <h4 class="about-subheading">A geospatial researcher working at the intersection of InSAR, remote sensing, and machine learning.</h4>
                 <p class="about-para">
-                    I'm currently affiliated with the <strong>Indian Institute of Science Education and Research (IISER) Mohali</strong>, working on InSAR monitoring of Himalayan landslides, ground subsidence in mountain cities, and ML-based debris-flow runout prediction. Since October 2025 I've been collaborating with <strong>Dr. Sansar Raj Meena at the University of Padova</strong> on large-scale landslide detection using PyGMTSAR and Sentinel-1. I'm also the founder of <strong>GeoClaw</strong>, a satellite-intelligence consultancy.
+                    I'm currently a researcher at the <strong>Indian Institute of Science Education and Research (IISER) Mohali</strong>, working under <strong>Dr. Yunus Ali Pulpadan</strong> on InSAR monitoring of Himalayan landslides, ground subsidence in mountain cities, and ML-based debris-flow runout prediction. I'm also the founder of <strong>GeoClaw</strong>, a satellite-intelligence consultancy, and the author of <strong>EO-SAR Change Detection</strong>, an open-source Python framework extending PyGMTSAR for combined optical and SAR change analysis.
                 </p>
                 <p class="about-para">
                     My path went through a 5-year integrated M.Sc. in Applied Geology at Pondicherry University, a PG Diploma in Remote Sensing & GIS at Jamia Millia Islamia (8.13/10), and hands-on roles at Survey of India, Wadia Institute, and CWRDM. I'm currently looking for <strong>PhD positions starting Fall 2026</strong>.
@@ -195,15 +195,53 @@
             <h2 class="section-heading text-center">Check out my research</h2>
             <h3 class="section-subheading text-center">Selected projects spanning landslides, glaciers, and climate</h3>
 
-            <div class="portfolio-grid">
-                <a href="#contact" class="portfolio-item">
-                    <img src="assets/images/proj-himalaya.jpg" alt="Sikkim Himalayas InSAR">
-                    <div class="portfolio-overlay">
-                        <span class="portfolio-category">InSAR · AI</span>
-                        <h3>Sikkim Himalayas Landslide Detection</h3>
-                        <p>University of Padova · Dr. Sansar Raj Meena · 2025–present</p>
+            <!-- Featured GitHub Project -->
+            <a href="https://github.com/athifsayyaf/eo-sar-change-detection" target="_blank" class="featured-project">
+                <div class="featured-left">
+                    <span class="featured-tag"><i class="bx bxl-github"></i> Featured · Open Source</span>
+                    <h3>EO-SAR Change Detection Framework</h3>
+                    <p>An open-source Python framework extending <strong>PyGMTSAR</strong> (Alexey Pechnikov) to bring <strong>Sentinel-2 optical</strong> and <strong>Sentinel-1 SAR</strong> into the same analysis space — enabling combined vegetation, urban, and deformation change detection for geohazard monitoring.</p>
+                    <ul class="featured-bullets">
+                        <li><i class="bx bx-check-circle"></i> Aligns EO and SAR products on a common grid</li>
+                        <li><i class="bx bx-check-circle"></i> Detects vegetation, urban, and deformation changes together</li>
+                        <li><i class="bx bx-check-circle"></i> Structured pipeline with Google Colab support</li>
+                        <li><i class="bx bx-check-circle"></i> Use cases: <strong>Chambal Badlands</strong> erosion &amp; <strong>Joshimath</strong> subsidence</li>
+                    </ul>
+                    <div class="featured-stack">
+                        <span>Python</span>
+                        <span>PyGMTSAR</span>
+                        <span>Sentinel-1</span>
+                        <span>Sentinel-2</span>
+                        <span>Google Colab</span>
                     </div>
-                </a>
+                    <div class="featured-cta">
+                        <span>View on GitHub</span>
+                        <i class="bx bx-right-arrow-alt"></i>
+                    </div>
+                </div>
+                <div class="featured-right">
+                    <div class="featured-visual">
+                        <div class="github-card">
+                            <div class="github-header">
+                                <i class="bx bxl-github"></i>
+                                <span>athifsayyaf / eo-sar-change-detection</span>
+                            </div>
+                            <div class="github-desc">
+                                A Python repository for detecting ground changes using Synthetic Aperture Radar (SAR) with observation data.
+                            </div>
+                            <div class="github-stats">
+                                <span><i class="bx bx-code-alt"></i> Python</span>
+                                <span><i class="bx bx-git-branch"></i> main</span>
+                                <span><i class="bx bx-star"></i> Public</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+
+            <h3 class="section-subheading text-center" style="margin-top: 60px;">Other Research Projects</h3>
+
+            <div class="portfolio-grid">
                 <a href="#contact" class="portfolio-item">
                     <img src="assets/images/proj-kuwari.jpg" alt="Kuwari landslide dam">
                     <div class="portfolio-overlay">
@@ -218,6 +256,14 @@
                         <span class="portfolio-category">Gully Erosion</span>
                         <h3>Chambal Badlands — Declining Erosion</h3>
                         <p>First-author under review at ESPL</p>
+                    </div>
+                </a>
+                <a href="#contact" class="portfolio-item">
+                    <img src="assets/images/proj-himalaya.jpg" alt="Himalayan cities InSAR">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">SBAS · PS</span>
+                        <h3>Sinking Himalayan Cities</h3>
+                        <p>Ground subsidence monitoring 2020-2025</p>
                     </div>
                 </a>
                 <a href="#contact" class="portfolio-item">
@@ -238,15 +284,18 @@
     <section class="clients">
         <div class="container">
             <h2 class="section-heading text-center">Affiliations &amp; Collaborators</h2>
+            <h3 class="section-subheading text-center">Institutions and research groups I've worked with</h3>
             <div class="clients-grid">
+                <div class="client-item client-primary">IISER Mohali</div>
                 <div class="client-item">University of Padova</div>
-                <div class="client-item">IISER Mohali</div>
+                <div class="client-item">IIT Roorkee</div>
                 <div class="client-item">NUST Oman</div>
                 <div class="client-item">Survey of India</div>
                 <div class="client-item">Jamia Millia Islamia</div>
-                <div class="client-item">Wadia Institute</div>
+                <div class="client-item">Wadia Institute of Himalayan Geology</div>
                 <div class="client-item">CWRDM Kozhikode</div>
                 <div class="client-item">Pondicherry University</div>
+                <div class="client-item">Geovigyan</div>
             </div>
         </div>
     </section>
@@ -265,21 +314,6 @@
                 <div class="timeline-row">
                     <div class="timeline-left">
                         <div class="timeline-company">
-                            <i class="bx bxs-flask"></i>
-                            <span>University of Padova</span>
-                        </div>
-                    </div>
-                    <div class="timeline-right">
-                        <span class="timeline-bullet"></span>
-                        <span class="timeline-date">Oct 2025 – Present</span>
-                        <h4 class="timeline-role">InSAR & AI Landslide Researcher</h4>
-                        <p>Developing a cloud-based InSAR modelling pipeline for large-scale landslide detection. Mapping creeping landslides in Sikkim using PyGMTSAR and Sentinel-1. Supervisor: Dr. Sansar Raj Meena.</p>
-                    </div>
-                </div>
-
-                <div class="timeline-row">
-                    <div class="timeline-left">
-                        <div class="timeline-company">
                             <i class="bx bxs-institution"></i>
                             <span>IISER Mohali</span>
                         </div>
@@ -288,7 +322,7 @@
                         <span class="timeline-bullet"></span>
                         <span class="timeline-date">Jan 2025 – Present</span>
                         <h4 class="timeline-role">Geospatial Modelling for Hazard Resource Mapping</h4>
-                        <p>Four concurrent projects under Dr. Yunus Ali Pulpadan: Kuwari landslide dam (LLOF &gt;158 km), Chambal badlands PyGMTSAR (ESPL first-author), sinking Himalayan cities (SBAS PS), ML/DL for debris-flow runout.</p>
+                        <p>Four concurrent projects under <strong>Dr. Yunus Ali Pulpadan</strong>: Kuwari landslide dam (LLOF inundation modelling &gt;158 km downstream, manuscript under review in <em>Landslides</em>), Chambal badlands advanced InSAR using PyGMTSAR (first-author in <em>ESPL</em>), sinking Himalayan cities (SBAS PS 2020-2025), and ML/DL models for debris-flow runout prediction.</p>
                     </div>
                 </div>
 
